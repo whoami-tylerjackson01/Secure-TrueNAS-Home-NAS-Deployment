@@ -779,7 +779,7 @@ Subsequent projects further expand the environment through Linux server administ
 ---
 
 <p align="center">
-  <a href="NEXT_PROJECT_URL">Next Project: Backrooms.local Small Office AD Home Lab ➡</a><br>
-  <a href="placeholder">Return to Main Portfolio
+  <a href="https://github.com/whoami-tylerjackson01/Backrooms.local-Small-Office-AD-Home-Lab">Next Project: Backrooms.local Small Office AD Home Lab ➡</a><br>
+  <a href="https://github.com/whoami-tylerjackson01/whoami-tylerjackson01/blob/main/README.md">Return to Main Portfolio
   </a>
 </p>
